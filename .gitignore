@@ -1,0 +1,9 @@
+# Fichiers système (Windows, macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fichiers temporaires (Office, éditeurs)
+~$*
+*.tmp
+*.bak
