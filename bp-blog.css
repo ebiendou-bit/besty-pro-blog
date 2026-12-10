@@ -184,6 +184,10 @@ body.single-post .entry-content h3{scroll-margin-top:calc(var(--bp-top) + 30px);
 body.single-post .entry-content a:not(.wp-block-button__link):not(.bp-btn){color:var(--bp-ink);text-decoration:underline;text-decoration-color:var(--bp-o);text-decoration-thickness:2px;text-underline-offset:3px;transition:color .2s,background .2s}
 body.single-post .entry-content a:not(.wp-block-button__link):not(.bp-btn):hover{color:var(--bp-o2);background:var(--bp-cream)}
 body.single-post .entry-content strong{color:var(--bp-ink)}
+/* Composants sur fond sombre (citation, appel à l'action, étiquette) : liens et gras en clair, sinon les deux règles ci-dessus leur donnent la couleur du fond */
+body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag) a:not(.wp-block-button__link):not(.bp-btn){color:#fff}
+body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag) a:not(.wp-block-button__link):not(.bp-btn):hover{color:#FFB37D;background:transparent}
+body.single-post .entry-content :is(.bp-quote,.bp-tag) strong{color:#fff}
 body.single-post .entry-content ul:not([class*="bp-"]){list-style:none;padding-left:0;margin-left:0}
 body.single-post .entry-content ul:not([class*="bp-"])>li{position:relative;padding-left:30px;margin-bottom:.55em}
 body.single-post .entry-content ul:not([class*="bp-"])>li::before{content:"";position:absolute;left:6px;top:.62em;width:9px;height:9px;border-radius:3px;background:var(--bp-o);transform:rotate(45deg)}
