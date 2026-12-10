@@ -14,7 +14,7 @@
   if (!(isSingle || isBlog || isSearch || isArch)) return;
 
   var BLOG = '/la-veille/';
-  var RDV = 'https://calendar.app.google/er8jgdDRRymmYCNg8';
+  var RDV = 'https://calendar.app.google/ZkYWciE1DNwyZPhv9';
   var ABOUT = '/mon-adn/';
   var AUTHOR = 'Emrik BIENDOU';
   var API = (d.querySelector('link[rel="https://api.w.org/"]') || {}).href || '/wp-json/';
