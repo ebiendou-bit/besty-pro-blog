@@ -1,6 +1,39 @@
-# Besty Pro — Blog & modèle d'article
+# Besty Pro — design éditorial du blog « La veille »
 
-Copie de référence du design en ligne sur besty-pro.com (8 décembre 2026).
+Le design du blog de [besty-pro.com](https://besty-pro.com/la-veille/), conçu par [Emrik BIENDOU](https://github.com/ebiendou-bit), consultant marketing digital, CRM, data et IA.
+Il tient en une feuille de styles et un script injectés dans WordPress : aucun thème enfant, aucune extension supplémentaire.
+
+**En ligne :** [la page du blog](https://besty-pro.com/la-veille/) · [un exemple d'article](https://besty-pro.com/prospection-telephonique-2026-les-regles-pour-votre-crm/)
+
+## Ce que fait le code
+
+**Sur la page du blog, les catégories et la recherche**
+- Les articles s'affichent en cartes, et chaque catégorie a sa couleur. Les 6 couleurs sont les mêmes que dans le calendrier éditorial.
+- Chaque catégorie affiche son nombre d'articles. La recherche filtre les articles pendant la frappe, et le temps de lecture apparaît sur chaque carte.
+
+**Dans chaque article, ajouté automatiquement**
+- Un sommaire qui suit la lecture, une barre de progression et le temps de lecture.
+- En fin d'article : les boutons de partage, l'encadré auteur et une sélection « À lire aussi ».
+- La FAQ s'affiche en accordéon (données structurées Yoast), avec des animations d'apparition et un bouton de retour en haut.
+
+**Des composants d'article à poser sans code**
+- 11 composants, chacun activé par une simple classe CSS dans l'éditeur WordPress : chapô avec lettrine, encadré « En bref », encadrés info et vigilance, comparatif, liste de contrôle, étapes numérotées, schéma de processus, citation, cas pratique, « L'essentiel à retenir », appel à l'action.
+
+## Choix techniques
+- **Réversible :** le code est injecté par l'extension *WP Headers and Footers*, entre deux repères. Le supprimer rend l'affichage d'origine, et aucun fichier du thème (Astra) n'est modifié.
+- **Léger :** JavaScript natif, sans jQuery ni autre bibliothèque (29 Ko), et une seule feuille de styles (38 Ko) qui ne s'applique qu'aux pages du blog.
+- **Cohérent :** les couleurs et le style sont définis par des variables CSS, ce qui permet de changer la charte en un seul endroit.
+
+## Fichiers
+| Fichier | Rôle |
+|---|---|
+| `bp-blog.css` | Styles du blog, des cartes et des composants d'article |
+| `bp-blog.js` | Sommaire, temps de lecture, recherche, partage, encadré auteur, « À lire aussi », animations |
+| `article-prospection-telephonique-2026.html` | Contenu de l'article d'exemple (blocs de l'éditeur WordPress) |
+
+---
+
+# Mode d'emploi
 
 ## Où est le code sur le site
 - **Réglages › WP Headers and Footers**
@@ -43,3 +76,6 @@ Copie de référence du design en ligne sur besty-pro.com (8 décembre 2026).
 | Bloc FAQ Yoast | — | Accordéon automatique |
 
 `article-prospection-telephonique-2026.html` : contenu (blocs) de l'article refondu. L'ancienne version reste dans les révisions WordPress de l'article.
+
+## Droits
+© 2026 Besty Pro — Emrik BIENDOU. Ce code est publié pour montrer le travail réalisé ; tous droits réservés.
