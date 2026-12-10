@@ -184,10 +184,10 @@ body.single-post .entry-content h3{scroll-margin-top:calc(var(--bp-top) + 30px);
 body.single-post .entry-content a:not(.wp-block-button__link):not(.bp-btn){color:var(--bp-ink);text-decoration:underline;text-decoration-color:var(--bp-o);text-decoration-thickness:2px;text-underline-offset:3px;transition:color .2s,background .2s}
 body.single-post .entry-content a:not(.wp-block-button__link):not(.bp-btn):hover{color:var(--bp-o2);background:var(--bp-cream)}
 body.single-post .entry-content strong{color:var(--bp-ink)}
-/* Composants sur fond sombre (citation, appel à l'action, étiquette) : liens et gras en clair, sinon les deux règles ci-dessus leur donnent la couleur du fond */
-body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag) a:not(.wp-block-button__link):not(.bp-btn){color:#fff}
-body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag) a:not(.wp-block-button__link):not(.bp-btn):hover{color:#FFB37D;background:transparent}
-body.single-post .entry-content :is(.bp-quote,.bp-tag) strong{color:#fff}
+/* Composants sur fond sombre (citation, appel à l'action, étiquette sur fond encre) : liens et gras en clair, sinon les deux règles ci-dessus leur donnent la couleur du fond. L'étiquette d'un cas pratique (.bp-example>.bp-tag) a la couleur de la catégorie : elle garde les règles de base */
+body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag:not(.bp-example>.bp-tag)) a:not(.wp-block-button__link):not(.bp-btn){color:#fff}
+body.single-post .entry-content :is(.bp-quote,.bp-cta,.bp-tag:not(.bp-example>.bp-tag)) a:not(.wp-block-button__link):not(.bp-btn):hover{color:#FFB37D;background:transparent}
+body.single-post .entry-content :is(.bp-quote,.bp-tag:not(.bp-example>.bp-tag)) strong{color:#fff}
 body.single-post .entry-content ul:not([class*="bp-"]){list-style:none;padding-left:0;margin-left:0}
 body.single-post .entry-content ul:not([class*="bp-"])>li{position:relative;padding-left:30px;margin-bottom:.55em}
 body.single-post .entry-content ul:not([class*="bp-"])>li::before{content:"";position:absolute;left:6px;top:.62em;width:9px;height:9px;border-radius:3px;background:var(--bp-o);transform:rotate(45deg)}
@@ -251,7 +251,8 @@ body.single-post .entry-content hr{border:0;height:1px;background:var(--bp-line)
 .entry-content .bp-cta::before,.entry-content .bp-cta::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(50px);animation:bpFloat 12s ease-in-out infinite alternate}
 .entry-content .bp-cta::before{width:300px;height:300px;right:-80px;top:-120px;background:var(--bp-o);opacity:.65}
 .entry-content .bp-cta::after{width:220px;height:220px;left:-60px;bottom:-120px;background:var(--bp-c);opacity:.5;animation-delay:-4s}
-.entry-content .bp-cta h2,.entry-content .bp-cta h3,.entry-content .bp-cta .bp-cta__title{color:#fff!important;margin:0 0 10px!important;padding:0!important;font:800 clamp(24px,2.6vw,32px)/1.2 Roboto,sans-serif!important}
+/* body.single-post : sans lui, les règles h2 et h3 des articles (plus haut, en !important) l'emportaient et un titre de l'encadré restait couleur du fond */
+body.single-post .entry-content .bp-cta h2,body.single-post .entry-content .bp-cta h3,.entry-content .bp-cta .bp-cta__title{color:#fff!important;margin:0 0 10px!important;padding:0!important;font:800 clamp(24px,2.6vw,32px)/1.2 Roboto,sans-serif!important}
 .entry-content .bp-cta h2::before{display:none!important}
 .entry-content .bp-cta p{color:rgba(255,255,255,.8)!important;max-width:560px}
 .entry-content .bp-cta strong{color:#fff!important}
